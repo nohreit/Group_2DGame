@@ -1,0 +1,14 @@
+{ "columns":21,
+ "image":"..\/images\/tilesheets\/oak_woods_tileset.png",
+ "imageheight":360,
+ "imagewidth":504,
+ "margin":0,
+ "name":"oak_tileset",
+ "spacing":0,
+ "tilecount":315,
+ "tiledversion":"1.11.2",
+ "tileheight":24,
+ "tilewidth":24,
+ "type":"tileset",
+ "version":"1.10"
+}
